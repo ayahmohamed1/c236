@@ -49,7 +49,7 @@ const content = {
     title: 'a letter',
     nextButton: 'A SONG FOR YOU',
     message: ` 
-    I love you more than words could ever explain, and I hope you know how much you truly mean to me. You are my back, my support, my safe place, my husband, my lover, my best friend, and even my brother. You are not just my boyfriend,you are my person, the one I can lean on no matter what life brings. my life with you is the best life I could ever ask for You make everything feel more beautiful, more meaningful, and more worth it. No one in this world could ever take your place, and no matter who comes into my life, nobody will ever have the place you have in my heart.
+   عمر حبيبى والوحيد القريب لقلبى كل سنه واحنا سوا مفيش حاجه مفرقانا وكل سنه نحتفل بيه سوا يعمرى والسنه الجايه نحتفل بيه واحنا مخطوبين ان شاء الله السنه اللى فاتت قولتلى ان كان نفسك تقضى عيد ميلادك معايا وقولتلى انها متعوضه وانا عوضتهالك اهو يعمرى وبنحتفل بيه سوا وانت بتقرأ الماسدج دى جمبى ومبتسم وهتبصلى دلوقتى وتضحك 😂♥️ سلومتك بتحبك اوى عدينا ب ايام كتير اوى كلها مشاكل ومش فاهمين فيها بعض بس برغم المشاكل دا احنا حبنا لبعض بيزيد وربنا يديم حبنا لبعض وتفضل جمبى ومعايا وكل سنه نكبر سوا واشوفك انجح واحد وانا ف ضهرك وسنداك زى مانت ساندنى وواقف جمبى ف كل اوقاتى بحبك اوى ينورعينى 🥹🫂🫂🫂🫂
 `,
     signoff: 'I love you always,',
     signature: 'Your love ♡',
